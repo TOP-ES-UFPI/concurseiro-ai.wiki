@@ -27,3 +27,6 @@ Ambiente de aplicação:
 
 ### Objetivos Específicos
 - Otimizar os estudos e aumentar o engajamento do estudante.
+
+## Arquitetura
+![concursoia_mlops](https://github.com/user-attachments/assets/731b94d1-06ff-44bc-bd5a-9665a14a3eec)
